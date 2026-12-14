@@ -39,13 +39,13 @@ Tools
 </h2>
  
 <p>
-  <a href="https://www.atlassian.com/software/jira" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/jira/jira-original.svg" alt="Jira" width="40" height="40"/></a>
-  <a href="https://www.postman.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postman/postman-original.svg" alt="Postman" width="40" height="40"/></a>
-  <a href="https://developer.chrome.com/docs/devtools" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/chrome/chrome-original.svg" alt="Chrome DevTools" width="40" height="40"/></a>
-  <a href="https://git-scm.com/" target="_blank" rel="noreferrer"><img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/></a>
+  <img src="https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white" alt="Jira"/>
+  <img src="https://img.shields.io/badge/TestRail-65C179?style=for-the-badge&logoColor=white" alt="TestRail"/>
+  <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" alt="Postman"/>
+  <img src="https://img.shields.io/badge/Chrome%20DevTools-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Chrome DevTools"/>
+  <img src="https://img.shields.io/badge/Android%20Studio-3DDC84?style=for-the-badge&logo=androidstudio&logoColor=white" alt="Android Studio"/>
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"/>
 </p>
- 
-TestRail · Android Studio emulator
  
 <h2>
   <img width="30px" align="center" src="https://www.svgrepo.com/show/12934/laptop.svg"/>
@@ -64,9 +64,6 @@ TestRail · Android Studio emulator
   Projects
 </h2>
  
-<!-- Розкоментуй, коли додаси QA-репозиторій:
-- 🧪 [QA portfolio](ПОСИЛАННЯ) – test cases, checklists and bug reports
--->
 - 🛠️ [Landing Page: Nothing Store](https://yevheniia-biliaieva.github.io/Nothing_landing-page/)
   Built with HTML, CSS, Flexbox, Grid, and fully responsive. Front-end practice that helps me understand UI behaviour.
  
@@ -78,4 +75,5 @@ TestRail · Android Studio emulator
 - Ukrainian: Native
 - Czech: B2
 - English: B1
+ 
  
